@@ -13,6 +13,7 @@ The portfolio follows a structured penetration testing methodology, covering net
 | [01 - Network Reconnaissance](./01-network-reconnaissance/) | Nmap | Host discovery, service enumeration and attack surface identification |
 | [02 - SMB Security Assessment](./02-smb-enumeration/) | Nmap, enum4linux, smbclient | User enumeration, password policy analysis and security misconfiguration validation |
 | [03 - Vulnerability Assessment](./03-vulnerability-assessment/) | Nmap NSE, Vulners, GVM/OpenVAS | CVE identification, CVSS analysis and vulnerability scanner configuration |
+| [04 - Packet Crafting and Traffic Analysis](./04-packet-crafting-scapy/) | Python, Scapy, Wireshark | Packet manipulation, protocol analysis and PCAP inspection |
 
 ## Penetration Testing Methodology
 
@@ -32,6 +33,9 @@ The portfolio follows a structured penetration testing methodology, covering net
 - CVE research and CVSS interpretation
 - Security findings documentation
 - Risk assessment and remediation
+- Packet crafting and manipulation
+- Network traffic capture and analysis
+- TCP/IP protocol analysis
 
 ## Tools and Technologies
 
@@ -43,6 +47,9 @@ The portfolio follows a structured penetration testing methodology, covering net
 - Greenbone Vulnerability Management (GVM/OpenVAS)
 - VMware
 - Linux
+- Python
+- Scapy
+- Wireshark
 
 ## Training
 
